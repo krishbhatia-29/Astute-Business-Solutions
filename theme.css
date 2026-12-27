@@ -413,3 +413,22 @@ html.dark-theme .job-detail ul { color: #dcd7d2 !important; }
   .leadership-section { padding-top: 64px !important; padding-bottom: 64px !important; }
   .contact-phone-grid { grid-template-columns: 1fr !important; }
 }
+header .brand,
+header a.brand {
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: auto !important;
+  flex: 0 0 auto !important;
+  overflow: visible !important;
+  background: none !important;
+}
+
+header .brand img,
+header a.brand img {
+  display: block !important;
+  width: auto !important;
+  height: 44px !important;
+  max-width: 240px !important;
+  object-fit: contain !important;
+}
