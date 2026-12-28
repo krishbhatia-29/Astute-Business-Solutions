@@ -12,23 +12,24 @@
 <style>
 :root{--red:#4A1E15;--red-bright:#C95B48;--grey:#181818;--ink:#252525;--muted:#6d6d6d;--line:#e6e2df;--soft:#f7f6f4;--white:#fff;--gold:#b28a32;--radius:18px}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;line-height:1.65;transition:background-color .22s ease,color .22s ease}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;line-height:1.65;overflow-x:hidden;width:100%;transition:background-color .22s ease,color .22s ease}
 a{text-decoration:none;color:inherit}
 button,input,select,textarea{font:inherit}
+img{max-width:100%;height:auto}
 .container{width:min(1160px,92%);margin:auto}
 
 .topbar{background:var(--grey);color:#e4e1de;font-size:12px;border-bottom:1px solid rgba(255,255,255,.08)}
 .topbar-in{display:flex;justify-content:space-between;align-items:center;padding:9px 0}
 
 .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav-wrap{min-height:78px;display:flex;align-items:center;gap:22px}
-.brand{display:inline-flex;align-items:center;margin-right:auto;min-width:160px;height:52px;overflow:visible;font:800 14px Manrope;letter-spacing:.06em;color:var(--grey)}
-.brand img{display:block;width:auto;height:44px;max-width:220px;object-fit:contain;object-position:left center;transform:none}
+.nav-wrap{min-height:78px;display:flex;align-items:center;gap:14px}
+.brand{display:inline-flex;align-items:center;margin-right:auto;min-width:0;height:52px;overflow:visible;font:800 14px Manrope;letter-spacing:.06em;color:var(--grey)}
+.brand img{display:block;width:auto;height:44px;max-width:210px;object-fit:contain;object-position:left center;transform:none}
 .nav-links{display:flex;gap:18px;align-items:center;font-size:13px;font-weight:700;color:#45413e}
 .nav-links a:hover{color:var(--red)}
-.nav-cta{background:var(--red);color:#fff;padding:11px 17px;border-radius:9px;font-weight:800;font-size:12px}
-.menu-btn{display:none;border:0;background:none;font-size:25px;color:var(--grey);cursor:pointer}
+.nav-cta{background:var(--red);color:#fff;padding:11px 17px;border-radius:9px;font-weight:800;font-size:12px;white-space:nowrap;flex-shrink:0}
+.menu-btn{display:none;border:0;background:none;font-size:25px;color:var(--grey);cursor:pointer;padding:6px;line-height:1;flex-shrink:0}
 
 /* Minimal Premium Hero */
 .hero{
@@ -50,26 +51,27 @@ button,input,select,textarea{font:inherit}
   background:radial-gradient(circle, rgba(24,24,24,.05), transparent 70%);
   pointer-events:none;
 }
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:70px;align-items:center;padding:100px 0}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center;padding:96px 0}
+.hero-copy,.hero-panel{min-width:0;max-width:100%}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;font:800 10px Manrope;letter-spacing:.16em;color:var(--red);text-transform:uppercase}
 .eyebrow:before{content:'';width:28px;height:1px;background:currentColor}
 .hero .eyebrow{color:#7a271d}
-.hero h1{font:800 clamp(44px,5.8vw,76px) Manrope;letter-spacing:-.05em;line-height:1.08;margin:20px 0;color:#181818}
+.hero h1{font:800 clamp(32px,5.6vw,74px) Manrope;letter-spacing:-.045em;line-height:1.08;margin:18px 0;color:#181818;overflow-wrap:break-word}
 .hero h1 .trust-accent{color:var(--red)}
 .hero p{font-size:17px;color:#46423f;max-width:680px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .btn{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:10px;padding:13px 19px;font-weight:800;font-size:13px;cursor:pointer}
 .btn-primary{background:var(--red);color:#fff}
 .btn-primary:hover{background:#62271b}
 .btn-outline-light{border:1px solid rgba(24,24,24,.28);color:#181818;background:#fff}
 
-.hero-panel{background:#fff;border:1px solid #e2dbd5;border-radius:24px;padding:30px;box-shadow:0 16px 40px rgba(24,24,24,.05)}
-.hero-panel-main{display:flex;flex-direction:column;gap:6px;padding-bottom:25px;border-bottom:1px solid var(--line)}
-.hero-number{font:800 54px Manrope;color:#181818}
+.hero-panel{background:#fff;border:1px solid #e2dbd5;border-radius:24px;padding:30px;box-shadow:0 16px 40px rgba(24,24,24,.05);width:100%}
+.hero-panel-main{display:flex;flex-direction:column;gap:6px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.hero-number{font:800 clamp(34px,4.5vw,54px)/1.1 Manrope;color:#181818}
 .hero-panel-main span:last-child{font-size:14px;color:#57534e}
 .mini-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
-.mini-stat{padding:18px;background:#f7f5f2;border:1px solid var(--line);border-radius:13px;min-height:105px}
-.mini-stat b{display:block;font:800 20px Manrope;color:#181818}
+.mini-stat{padding:16px;background:#f7f5f2;border:1px solid var(--line);border-radius:13px;min-height:98px;min-width:0}
+.mini-stat b{display:block;font:800 19px Manrope;color:#181818}
 .mini-stat span{font-size:11px;color:#6d6d6d}
 
 .section{padding:88px 0}
@@ -78,9 +80,10 @@ button,input,select,textarea{font:inherit}
 .section-heading h2{font:800 38px/1.15 Manrope;letter-spacing:-.035em;margin:12px 0}
 .section-heading p{color:var(--muted);margin:0}
 .about-grid,.compliance-grid,.presence-grid,.contact-grid,.leadership-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.about-grid>*,.compliance-grid>*,.presence-grid>*,.contact-grid>*,.leadership-grid>*{min-width:0}
 .about-copy p,.leadership-copy p{font-size:16px;color:#4d4946}
 .about-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.about-cards article,.service-card,.process-grid article,.reach-card,.form-card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+.about-cards article,.service-card,.process-grid article,.reach-card,.form-card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff;min-width:0}
 .about-cards article{background:var(--grey);border-color:#333;color:#fff}
 .about-cards article p{color:#d2d0ce}
 .about-cards span,.service-card>span{font:800 11px Manrope;color:var(--red);letter-spacing:.12em}
@@ -114,7 +117,7 @@ button,input,select,textarea{font:inherit}
 .reach-card div{padding:18px 0;border-bottom:1px solid #3a3a3a}
 .reach-card div:last-child{border-bottom:0}
 .reach-card b{display:block;font:800 19px Manrope;color:#fff}
-.reach-card span{font-size:13px;color:#c2bdb8}
+.reach-card span{display:block;margin-top:4px;font-size:13px;color:#c2bdb8}
 
 .leadership-section{background:#fff}
 .leadership-panel{background:var(--grey);border:1px solid #303030;border-radius:24px;padding:46px;color:#fff;position:relative;overflow:hidden}
@@ -122,7 +125,7 @@ button,input,select,textarea{font:inherit}
 .leadership-copy{position:relative;z-index:1}
 .leadership-copy p{color:#d8d5d2;max-width:760px}
 .leader-kicker{font:800 11px Manrope;letter-spacing:.16em;text-transform:uppercase;color:#e0b5aa}
-.leader-name{font:800 clamp(34px,4vw,54px)/1.08 Manrope;letter-spacing:-.04em;margin:10px 0;color:#fff}
+.leader-name{font:800 clamp(30px,4vw,54px)/1.08 Manrope;letter-spacing:-.04em;margin:10px 0;color:#fff}
 .leader-role{font:700 15px Manrope;color:#e38b78}
 .leadership-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px;max-width:700px}
 .leadership-fact{border:1px solid #3a3a3a;background:#202020;border-radius:14px;padding:18px}
@@ -145,20 +148,20 @@ button,input,select,textarea{font:inherit}
 
 .contact-section{background:#fff}
 .contact-list{display:grid;gap:12px}
-.contact-list>a,.contact-list>div{border-bottom:1px solid var(--line);padding:14px 0}
+.contact-list>a,.contact-list>div{border-bottom:1px solid var(--line);padding:14px 0;word-break:break-word}
 .contact-list span{display:block;color:#787470;font:800 10px Manrope;letter-spacing:.14em}
 .contact-list b{display:block;font-size:15px;margin-top:4px}
 .contact-phone-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .contact-phone-grid>a{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}
 .contact-phone-grid b{font-size:17px}
-.contact-main h2{font:800 clamp(34px,4vw,48px)/1.08 Manrope;letter-spacing:-.035em;margin:14px 0}
+.contact-main h2{font:800 clamp(30px,4vw,48px)/1.08 Manrope;letter-spacing:-.035em;margin:14px 0}
 .contact-main p{font-size:17px;color:#57534e}
 .map-link{color:var(--red);font-weight:800}
 
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.68);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.68);display:none;align-items:center;justify-content:center;padding:16px;z-index:100}
 .modal.open{display:flex}
-.modal-box{width:min(720px,100%);max-height:90vh;overflow:auto;background:#fff;color:#181818;border-radius:20px;padding:30px;position:relative}
-.modal-close{position:absolute;right:16px;top:12px;border:0;background:#f3f2f0;color:#181818;width:36px;height:36px;border-radius:50%;font-size:22px;cursor:pointer}
+.modal-box{width:min(720px,100%);max-height:90vh;overflow:auto;background:#fff;color:#181818;border-radius:20px;padding:28px;position:relative}
+.modal-close{position:absolute;right:14px;top:12px;border:0;background:#f3f2f0;color:#181818;width:36px;height:36px;border-radius:50%;font-size:22px;cursor:pointer}
 .job-meta{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0}
 .job-meta div{background:#f7f6f4;border-radius:12px;padding:13px}
 .job-meta span{display:block;font-size:10px;color:#6d6d6d;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
@@ -265,18 +268,46 @@ html.dark-theme .theme-float .theme-dot{background:#181818;border-color:#9b2c22}
 
 @media(max-width:950px){
   .nav-links{display:none}.menu-btn{display:block}
-  .nav-links.open{display:flex;position:absolute;top:78px;left:0;right:0;background:#fff;padding:18px 4%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex;position:absolute;top:72px;left:0;right:0;background:#fff;padding:18px 4%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line);box-shadow:0 12px 28px rgba(0,0,0,.08)}
   html.dark-theme .nav-links.open{background:#1a1d24;border-bottom-color:#323743}
-  .hero-grid,.about-grid,.compliance-grid,.presence-grid,.contact-grid,.leadership-grid{grid-template-columns:1fr}.hero-grid{padding:70px 0}
+  .hero-grid,.about-grid,.compliance-grid,.presence-grid,.contact-grid,.leadership-grid{grid-template-columns:1fr;gap:32px}
+  .hero-grid{padding:52px 0 64px}
   .service-grid,.process-grid,.recognition-grid,.career-grid{grid-template-columns:1fr 1fr}.client-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:600px){
-  .topbar-in{flex-direction:column;align-items:flex-start;gap:2px}.brand{width:auto;height:46px}.brand img{height:38px;max-width:190px;object-fit:contain}
-  .section{padding:64px 0}.section-heading h2{font-size:30px}
+  .topbar-in{flex-direction:column;align-items:flex-start;gap:2px;font-size:11px}
+  .nav-wrap{min-height:68px;gap:8px}
+  .brand{height:40px}.brand img{height:34px;max-width:145px}
+  .nav-cta{padding:9px 11px;font-size:11px}
+  .hero-grid{padding:38px 0 48px;gap:26px}
+  .hero h1{font-size:clamp(30px,8.5vw,40px);line-height:1.12;margin:14px 0}
+  .hero p{font-size:15px}
+  .actions{flex-direction:column;align-items:stretch;margin-top:22px}
+  .actions .btn{width:100%}
+  .hero-panel{padding:22px 18px;border-radius:18px}
+  .hero-panel-main{padding-bottom:16px}
+  .hero-number{font-size:34px}
+  .mini-stat{padding:14px;min-height:auto}
+  .mini-stat b{font-size:17px}
+  .section{padding:56px 0}
+  .section-heading{margin-bottom:28px}
+  .section-heading h2,.compliance-grid h2{font-size:28px}
   .about-cards,.service-grid,.process-grid,.recognition-grid,.career-grid,.client-grid,.forms-grid{grid-template-columns:1fr}
-  .mini-stats{grid-template-columns:1fr 1fr}.job-meta{grid-template-columns:1fr}
-  .award-visual{height:210px}.award-visual img{max-height:170px}
-  .contact-phone-grid,.leadership-facts{grid-template-columns:1fr}.footer-in{flex-direction:column;align-items:flex-start}.leadership-panel{padding:32px 24px}
+  .job-meta{grid-template-columns:1fr}
+  .award-visual{height:200px}.award-visual img{max-height:164px}
+  .contact-phone-grid,.leadership-facts{grid-template-columns:1fr}
+  .footer-in{flex-direction:column;align-items:flex-start}
+  .leadership-panel{padding:28px 20px}
+  .leadership-panel:after{font-size:130px;right:-10px;bottom:-30px}
+  .modal-box{padding:22px 18px}
+  #jobTitle{font-size:24px!important}
+}
+@media(max-width:390px){
+  .brand img{height:30px;max-width:125px}
+  .nav-cta{padding:8px 9px;font-size:10px}
+  .hero h1{font-size:28px}
+  .hero-number{font-size:30px}
+  .mini-stats{grid-template-columns:1fr}
 }
 </style>
 <link rel="stylesheet" href="./theme.css?v=20261228">
@@ -293,7 +324,7 @@ html.dark-theme .theme-float .theme-dot{background:#181818;border-color:#9b2c22}
 <section class="section dark-section"><div class="container compliance-grid"><div><div class="eyebrow light">COMPLIANCE &amp; GOVERNANCE</div><h2>Responsible execution is part of the recovery process.</h2></div><div><p>We work within a clear compliance framework that follows relevant regulations and the policies set by our clients. All recovery and verification activities are carried out with strict compliance to legal, ethical, and procedural standards.</p><p>Our governance model emphasizes controlled communication, data privacy, and set processes. We regularly monitor these practices to ensure consistency and accountability in all our work.</p></div></div></section>
 <section class="section" id="clients"><div class="container"><div class="section-heading"><div class="eyebrow">OUR CLIENTS</div><h2>Trusted relationships across financial services.</h2></div><div class="client-grid"><div class="client-card"><img src="./assets/unity.webp" alt="Unity Small Finance Bank logo"><strong>Unity Small Finance Bank</strong></div><div class="client-card"><img src="./assets/axis.webp" alt="Axis Bank logo"><strong>Axis Bank</strong></div><div class="client-card"><img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Yes_Bank_Logo-01.png" alt="YES BANK current logo"><strong>YES BANK</strong></div><div class="client-card"><img src="https://www.indifi.com/blog/wp-content/uploads/2020/02/cropped-indifi-logo.png" alt="Indifi Technologies current logo"><strong>Indifi Technologies</strong></div><div class="client-card"><img src="./assets/hdfc.webp" alt="HDFC Bank logo"><strong>HDFC Bank</strong></div><div class="client-card"><img src="https://www.kotak.bank.in/content/dam/Kotak/bank-auctions/2024/e-auction-m-s-j-prasad/kotak_logo.png" alt="Kotak Mahindra Bank logo"><strong>Kotak Mahindra Bank</strong></div></div></div></section>
 <section class="section soft" id="recognition"><div class="container"><div class="section-heading"><div class="eyebrow gold-eyebrow">RECOGNITION</div><h2>Recognition earned through consistent execution.</h2></div><div class="recognition-grid"><article class="recognition-card"><div class="award-visual"><img src="./assets/agency-award.webp" alt="HDB Financial Services Agency of the Month award"></div><div class="award-date">FEBRUARY 2021</div><h3>Agency of the Month – Personal Loan</h3><p>HDB Financial Services Ltd. awarded Astute Business Solutions for consistent recovery performance and adherence to operational standards.</p></article><article class="recognition-card"><div class="award-visual"><img src="./assets/star-award.webp" alt="Axis Bank recognition award trophy"></div><div class="award-date">2024</div><h3>Excellence in Partnership</h3><p>Axis Bank recognised consistent delivery standards and a strong, trust-based working relationship with Astute Business Solutions.</p></article><article class="recognition-card"><div class="award-visual"><img src="./assets/axis-award.webp" alt="HDB Financial Services Star of the Month award trophy"></div><div class="award-date">FEBRUARY 2021</div><h3>Star of the Month</h3><p>HDB Financial Services recognised ABS for its effective recovery approach and structured portfolio oversight.</p></article></div></div></section>
-<section class="section" id="presence"><div class="container presence-grid"><div><div class="eyebrow">OUR REACH</div><h2>Localized field strength with nationwide communication reach.</h2><p>Our operational model is designed to combine localized field strength with nationwide communication reach. Dedicated field teams operate across proximity based assigned areas in Delhi NCR and select Uttar Pradesh locations, ensuring faster physical verification, borrower visits, and resolution support wherever required.</p><p>Complementing field execution, our centralized tele-calling center in New Delhi enables pan-India outreach, allowing continuous borrower engagement, structured follow-ups, and coordinated recovery actions across multiple portfolios simultaneously.</p></div><div class="reach-card"><div><b>Delhi NCR</b><span>Proximity based assigned areas</span></div><div><b>Uttar Pradesh (Select Areas)</b><span>Proximity based assigned areas</span></div><div><b>Pan-India</b><span>Centralized tele-calling outreach from New Delhi</span></div></div></div></section>
+<section class="section" id="presence"><div class="container presence-grid"><div><div class="eyebrow">OUR REACH</div><h2>Localized field strength with nationwide communication reach.</h2><p>Our operational model is designed to combine localized field strength with nationwide communication reach. Dedicated field teams operate across Delhi NCR and Uttar Pradesh locations, ensuring faster physical verification, borrower visits, and resolution support wherever required.</p><p>Complementing field execution, our centralized tele-calling center in New Delhi enables pan-India outreach, allowing continuous borrower engagement, structured follow-ups, and coordinated recovery actions across multiple portfolios simultaneously.</p></div><div class="reach-card"><div><b>Delhi NCR</b></div><div><b>Uttar Pradesh</b></div><div><b>Pan-India</b><span>Centralized tele-calling outreach from New Delhi</span></div></div></div></section>
 <section class="section dark-section" id="careers"><div class="container"><div class="section-heading"><div class="eyebrow light">CAREERS</div><h2>Join the ABS team.</h2><p>Click any role to first view its basic job information. Apply only after reviewing the details.</p></div><div class="career-grid"><button class="career-card" data-role="telecaller"><span>OPERATIONS</span><h3>Tele-caller - Collections/ Recovery</h3><b>View job details →</b></button><button class="career-card" data-role="supervisor"><span>OPERATIONS</span><h3>Supervisor - Collections/ Recovery</h3><b>View job details →</b></button><button class="career-card" data-role="teamleader"><span>OPERATIONS</span><h3>Team Leader - Collections/ Recovery</h3><b>View job details →</b></button><button class="career-card" data-role="field"><span>FIELD OPERATIONS</span><h3>Field Executive - Debt Recovery</h3><b>View job details →</b></button><button class="career-card" data-role="backend"><span>ADMIN</span><h3>Backend Operator - Admin</h3><b>View job details →</b></button><button class="career-card" data-role="others"><span>OTHER</span><h3>Others</h3><b>View job details →</b></button></div></div></section>
 <section class="section" id="enquiry"><div class="container"><div class="section-heading"><div class="eyebrow">CONNECT WITH US</div><h2>Start a conversation with ABS.</h2><p>Business enquiries and job applications can be sent directly to WhatsApp.</p></div><div class="forms-grid"><form class="form-card" id="businessForm"><h3>Business Enquiry</h3><label>Name<input required name="name"></label><label>Company<input name="company"></label><label>Phone<input required name="phone" type="tel"></label><label>Email<input required name="email" type="email"></label><label>Message<textarea required name="message"></textarea></label><button class="btn btn-primary" type="submit">Send Enquiry</button><small>Opens WhatsApp with your enquiry.</small></form><form class="form-card" id="jobForm"><h3>Job Application</h3><label>Name<input required name="name"></label><label>Phone<input required name="phone" type="tel"></label><label>Email<input required name="email" type="email"></label><label>Position<select required name="role"><option value="">Select position</option><option>Tele-caller - Collections/ Recovery</option><option>Supervisor - Collections/ Recovery</option><option>Team Leader - Collections/ Recovery</option><option>Field Executive - Debt Recovery</option><option>Backend Operator - Admin</option><option>Others</option></select></label><label>Experience<input name="experience"></label><label>Message<textarea name="message"></textarea></label><button class="btn btn-primary" type="submit">Send Application</button><small>Opens WhatsApp with your application details.</small></form></div></div></section>
 <section class="section" id="contact"><div class="container contact-grid"><div class="contact-main"><div class="eyebrow">GET IN TOUCH</div><h2>Astute Business Solutions</h2><p>Precision. Compliance. Performance.</p></div><div class="contact-list"><div class="contact-phone-grid"><a href="tel:+919899199249"><span>PHONE</span><b>+91 9899199249</b></a><a href="tel:+918448952668"><span>PHONE</span><b>+91 8448952668</b></a></div><a href="mailto:sumit.bhatia@astutebusiness.co.in"><span>E-MAIL</span><b>sumit.bhatia@astutebusiness.co.in</b></a><div><span>OFFICE</span><b>WZ-2/10A, 3rd Floor, Surya Complex, Budella Market, Vikas Puri, New Delhi - 110018</b></div><a class="map-link" href="https://maps.app.goo.gl/zfMsBftTLVyd1VKt8?g_st=ic" target="_blank" rel="noopener">Open office location in Google Maps →</a></div></div></section>
@@ -312,9 +343,8 @@ const jobs={
   type:'FIELD OPERATIONS',
   meta:[
    ['Employment','Full-Time'],
-   ['Location','proximity based assigned areas'],
+   ['Location','Proximity based assigned areas'],
    ['Salary','₹12,000 – ₹30,000/month (depending on experience) + incentives'],
-   ['Payout','Credited on the 10th of every month'],
    ['Hours','9:30 AM – 6:30 PM'],
    ['Work week','6 Days a Week']
   ],
