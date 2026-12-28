@@ -10,39 +10,278 @@
 (function(){try{if(localStorage.getItem('abs_theme')==='dark'){document.documentElement.classList.add('dark-theme');}}catch(e){}})();
 </script>
 <style>
-:root{--red:#4A1E15;--grey:#181818;--ink:#252525;--muted:#6d6d6d;--line:#e6e2df;--soft:#f7f6f4;--white:#fff;--gold:#b28a32;--radius:18px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}.container{width:min(1160px,92%);margin:auto}
-.topbar{background:var(--grey);color:#ddd;font-size:12px}.topbar-in{display:flex;justify-content:space-between;align-items:center;padding:9px 0}.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav-wrap{min-height:78px;display:flex;align-items:center;gap:22px}.brand{display:flex;align-items:center;margin-right:auto;min-width:160px;height:54px;overflow:hidden;font:800 14px Manrope;letter-spacing:.06em;color:var(--grey)}.brand img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center;transform:none}.nav-links{display:flex;gap:18px;align-items:center;font-size:13px;font-weight:700;color:#45413e}.nav-links a:hover{color:var(--red)}.nav-cta{background:var(--red);color:#fff;padding:11px 17px;border-radius:9px;font-weight:800;font-size:12px}.menu-btn{display:none;border:0;background:none;font-size:25px;color:var(--grey)}
-.hero{background:var(--grey);color:#fff;position:relative;overflow:hidden}.hero:before{content:'';position:absolute;width:600px;height:600px;border-radius:50%;right:-205px;top:-270px;background:radial-gradient(circle,rgba(74,30,21,.76),rgba(74,30,21,.28) 43%,transparent 70%)}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:70px;align-items:center;padding:100px 0}.eyebrow{display:inline-flex;align-items:center;gap:9px;font:800 10px Manrope;letter-spacing:.16em;color:var(--red);text-transform:uppercase}.eyebrow:before{content:'';width:28px;height:1px;background:currentColor}.hero .eyebrow{color:#d5a99e}.hero h1{font:800 clamp(44px,5.8vw,76px) Manrope;letter-spacing:-.05em;line-height:1.03;margin:20px 0}.hero h1 .trust-accent{color:var(--red)}.hero p{font-size:17px;color:#d2d0ce;max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:10px;padding:13px 19px;font-weight:800;font-size:13px;cursor:pointer}.btn-primary{background:var(--red);color:#fff}.btn-outline-light{border:1px solid #666;color:#fff;background:transparent}.hero-panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:24px;padding:30px}.hero-panel-main{display:flex;flex-direction:column;gap:6px;padding-bottom:25px;border-bottom:1px solid rgba(255,255,255,.14)}.hero-number{font:800 54px Manrope;color:#fff}.hero-panel-main span:last-child{font-size:14px;color:#d8d5d2}.mini-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}.mini-stat{padding:18px;background:rgba(255,255,255,.05);border-radius:13px;min-height:105px}.mini-stat b{display:block;font:800 20px Manrope;color:#fff}.mini-stat span{font-size:11px;color:#aaa6a2}
-.section{padding:88px 0}.soft{background:var(--soft)}.section-heading{max-width:760px;margin-bottom:42px;text-align:left}.section-heading h2{font:800 38px/1.15 Manrope;letter-spacing:-.035em;margin:12px 0}.section-heading p{color:var(--muted);margin:0}.about-grid,.compliance-grid,.presence-grid,.contact-grid,.leadership-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}.about-copy p,.leadership-copy p{font-size:16px;color:#4d4946}.about-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}.about-cards article,.service-card,.process-grid article,.reach-card,.form-card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}.about-cards article{background:var(--grey);border-color:#333;color:#fff}.about-cards article p{color:#d2d0ce}.about-cards span,.service-card>span{font:800 11px Manrope;color:var(--red);letter-spacing:.12em}.about-cards h3,.service-card h3,.process-grid h3{font:800 20px Manrope;margin:10px 0}.about-cards span{color:#c66f5c}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service-card p,.process-grid p{color:#666;font-size:14px}.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.process-grid article>b{font:800 28px Manrope;color:var(--red)}.dark-section{background:var(--grey);color:#fff}.dark-section p{color:#c7c3c0}.eyebrow.light{color:#d5a99e}.compliance-grid h2{font:800 38px/1.15 Manrope;margin:12px 0}.client-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.client-card{border:1px solid var(--line);border-radius:16px;padding:24px;min-height:205px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;background:#fff}.client-card img{display:block;width:100%;height:125px;object-fit:contain}.client-card strong{font:800 15px Manrope}.gold-eyebrow{color:var(--gold)!important}.recognition-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.recognition-card{background:#fff;border:1px solid #e6e2df;border-radius:18px;overflow:hidden}.award-visual{height:220px;background:#faf9f6;display:grid;place-items:center;padding:18px;border-bottom:1px solid #eee}.award-visual img{width:auto;max-width:88%;height:auto;max-height:184px;object-fit:contain;display:block}.award-date{color:var(--gold);font:800 11px Manrope;letter-spacing:.14em;padding:20px 22px 0}.recognition-card h3{font:800 19px Manrope;line-height:1.25;margin:8px 22px}.recognition-card p{font-size:14px;color:#666;margin:0 22px 24px}.presence-grid{align-items:center}.reach-card{background:var(--grey);color:#fff;border-color:#333}.reach-card div{padding:18px 0;border-bottom:1px solid #3a3a3a}.reach-card div:last-child{border-bottom:0}.reach-card b{display:block;font:800 19px Manrope}.reach-card span{font-size:13px;color:#aaa}.leadership-section{background:#fff}.leadership-panel{background:var(--grey);border:1px solid #303030;border-radius:24px;padding:46px;color:#fff;position:relative;overflow:hidden}.leadership-panel:after{content:'25+';position:absolute;right:-20px;bottom:-55px;font:800 210px/1 Manrope;color:rgba(74,30,21,.24);pointer-events:none}.leadership-copy{position:relative;z-index:1}.leadership-copy p{color:#d2d0ce;max-width:760px}.leader-kicker{font:800 11px Manrope;letter-spacing:.16em;text-transform:uppercase;color:#d5a99e}.leader-name{font:800 clamp(34px,4vw,54px)/1.08 Manrope;letter-spacing:-.04em;margin:10px 0}.leader-role{font:700 15px Manrope;color:#c66f5c}.leadership-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px;max-width:700px}.leadership-fact{border:1px solid #3a3a3a;background:#202020;border-radius:14px;padding:18px}.leadership-fact b{display:block;font:800 24px Manrope;color:#fff}.leadership-fact span{font-size:12px;color:#aaa}.career-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.career-card{border:1px solid #3a3a3a;background:#202020;color:#fff;border-radius:16px;padding:24px;text-align:left;cursor:pointer;min-height:180px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}.career-card:hover{border-color:#755047;transform:translateY(-2px)}.career-card span{font:800 10px Manrope;letter-spacing:.14em;color:#c9a69d}.career-card h3{font:800 20px/1.25 Manrope;margin:12px 0}.career-card b{color:#d5a99e;font-size:13px}.forms-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.form-card h3{font:800 22px Manrope;margin-top:0}.form-card label{display:block;font-size:12px;font-weight:700;margin:12px 0}.form-card input,.form-card select,.form-card textarea{width:100%;margin-top:6px;padding:11px 12px;border:1px solid #ddd;border-radius:9px;outline:none;background:#fff}.form-card textarea{min-height:110px;resize:vertical}.form-card small{display:block;color:#777;margin-top:10px}.contact-section{background:#fff}.contact-list{display:grid;gap:12px}.contact-list>a,.contact-list>div{border-bottom:1px solid var(--line);padding:14px 0}.contact-list span{display:block;color:#8b8783;font:800 10px Manrope;letter-spacing:.14em}.contact-list b{display:block;font-size:15px;margin-top:4px}.contact-phone-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact-phone-grid>a{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}.contact-phone-grid b{font-size:17px}.contact-main h2{font:800 clamp(34px,4vw,48px)/1.08 Manrope;letter-spacing:-.035em;margin:14px 0}.contact-main p{font-size:17px;color:#666}.map-link{color:var(--red);font-weight:800}.modal{position:fixed;inset:0;background:rgba(0,0,0,.62);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}.modal.open{display:flex}.modal-box{width:min(720px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:20px;padding:30px;position:relative}.modal-close{position:absolute;right:16px;top:12px;border:0;background:#f3f2f0;width:36px;height:36px;border-radius:50%;font-size:22px;cursor:pointer}.job-meta{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0}.job-meta div{background:#f7f6f4;border-radius:12px;padding:13px}.job-meta span{display:block;font-size:10px;color:#777;font-weight:800;text-transform:uppercase;letter-spacing:.1em}.job-meta b{display:block;margin-top:3px;font-size:14px}.job-detail h4{font:800 15px Manrope;margin:20px 0 8px}.job-detail ul{padding-left:20px;color:#555}.modal-actions{display:flex;gap:10px;margin-top:24px}.modal-actions .btn{border:0}.footer-in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding:28px 0;color:#777;font-size:12px}.connect-links{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.connect-btn{display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;border-radius:9px;font-size:12px;font-weight:800;border:1px solid var(--line);background:#fff;color:var(--ink)}.connect-btn:hover{border-color:var(--red);color:var(--red)}.connect-btn.wa{background:#25d366;border-color:#25d366;color:#fff}
-.theme-float{position:fixed;right:22px;bottom:22px;width:74px;height:74px;border-radius:50%;border:2px solid var(--line);background:var(--grey);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;z-index:40;box-shadow:0 10px 28px rgba(0,0,0,.28);transition:.2s}
-.theme-float:hover{transform:translateY(-2px);border-color:#d5a99e}
-.theme-float .theme-dot{width:14px;height:14px;border-radius:50%;background:#f7f6f4;border:2px solid var(--red)}
-.theme-float .theme-label{font:800 9px/1.1 Manrope;letter-spacing:.06em;text-transform:uppercase;text-align:center}
-html.dark-theme body{background:#0e0e10;color:#f1efed}
-html.dark-theme .site-header{background:rgba(18,18,21,.96);border-bottom-color:#2b2b30}
-html.dark-theme .brand{color:#fff}
-html.dark-theme .nav-links{color:#d5d2cf}
-html.dark-theme .soft{background:#151518}
-html.dark-theme .leadership-section,html.dark-theme .contact-section{background:#0e0e10}
-html.dark-theme .section-heading p,html.dark-theme .contact-main p{color:#b5b1ad}
-html.dark-theme .about-copy p,html.dark-theme .leadership-copy p{color:#d8d5d2}
-html.dark-theme .service-card,html.dark-theme .process-grid article,html.dark-theme .form-card,html.dark-theme .client-card,html.dark-theme .recognition-card,html.dark-theme .contact-phone-grid>a{background:#18181c;border-color:#2d2d33;color:#f1efed}
-html.dark-theme .service-card p,html.dark-theme .process-grid p,html.dark-theme .recognition-card p{color:#b7b3af}
-html.dark-theme .award-visual{background:#121215;border-bottom-color:#2a2a30}
-html.dark-theme .form-card input,html.dark-theme .form-card select,html.dark-theme .form-card textarea{background:#111114;border-color:#34343c;color:#fff}
-html.dark-theme .connect-btn{background:#18181c;border-color:#333;color:#f1efed}
-html.dark-theme .modal-box{background:#18181c;color:#f1efed}
-html.dark-theme .job-meta div{background:#222228}
-html.dark-theme .theme-float{background:#f7f6f4;color:#181818;border-color:#4A1E15}
-html.dark-theme .theme-float .theme-dot{background:#181818}
-@media(max-width:950px){.nav-links{display:none}.menu-btn{display:block}.nav-links.open{display:flex;position:absolute;top:78px;left:0;right:0;background:#fff;padding:18px 4%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}html.dark-theme .nav-links.open{background:#18181c}.hero-grid,.about-grid,.compliance-grid,.presence-grid,.contact-grid,.leadership-grid{grid-template-columns:1fr}.hero-grid{padding:70px 0}.service-grid,.process-grid,.recognition-grid,.career-grid{grid-template-columns:1fr 1fr}.client-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.topbar-in{flex-direction:column;align-items:flex-start;gap:2px}.brand{width:165px;height:48px}.brand img{width:100%;height:100%;object-fit:contain}.section{padding:64px 0}.section-heading h2{font-size:30px}.about-cards,.service-grid,.process-grid,.recognition-grid,.career-grid,.client-grid,.forms-grid{grid-template-columns:1fr}.mini-stats{grid-template-columns:1fr 1fr}.job-meta{grid-template-columns:1fr}.award-visual{height:210px}.award-visual img{max-height:170px}.contact-phone-grid,.leadership-facts{grid-template-columns:1fr}.footer-in{flex-direction:column;align-items:flex-start}.leadership-panel{padding:32px 24px}}
+:root{--red:#4A1E15;--red-bright:#C95B48;--grey:#181818;--ink:#252525;--muted:#6d6d6d;--line:#e6e2df;--soft:#f7f6f4;--white:#fff;--gold:#b28a32;--radius:18px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;line-height:1.65;transition:background-color .22s ease,color .22s ease}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+.container{width:min(1160px,92%);margin:auto}
+
+.topbar{background:var(--grey);color:#e4e1de;font-size:12px;border-bottom:1px solid rgba(255,255,255,.08)}
+.topbar-in{display:flex;justify-content:space-between;align-items:center;padding:9px 0}
+
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-wrap{min-height:78px;display:flex;align-items:center;gap:22px}
+.brand{display:inline-flex;align-items:center;margin-right:auto;min-width:160px;height:52px;overflow:visible;font:800 14px Manrope;letter-spacing:.06em;color:var(--grey)}
+.brand img{display:block;width:auto;height:44px;max-width:220px;object-fit:contain;object-position:left center;transform:none}
+.nav-links{display:flex;gap:18px;align-items:center;font-size:13px;font-weight:700;color:#45413e}
+.nav-links a:hover{color:var(--red)}
+.nav-cta{background:var(--red);color:#fff;padding:11px 17px;border-radius:9px;font-weight:800;font-size:12px}
+.menu-btn{display:none;border:0;background:none;font-size:25px;color:var(--grey);cursor:pointer}
+
+/* Minimal Premium Hero */
+.hero{
+  position:relative;
+  overflow:hidden;
+  color:#181818;
+  background:
+    radial-gradient(900px 420px at 85% 0%, rgba(143,62,45,.08), transparent 65%),
+    linear-gradient(180deg, #faf9f7 0%, #f3f0ec 100%);
+}
+.hero:before{
+  content:'';
+  position:absolute;
+  width:520px;
+  height:520px;
+  border-radius:50%;
+  right:-210px;
+  top:-250px;
+  background:radial-gradient(circle, rgba(24,24,24,.05), transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:70px;align-items:center;padding:100px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font:800 10px Manrope;letter-spacing:.16em;color:var(--red);text-transform:uppercase}
+.eyebrow:before{content:'';width:28px;height:1px;background:currentColor}
+.hero .eyebrow{color:#7a271d}
+.hero h1{font:800 clamp(44px,5.8vw,76px) Manrope;letter-spacing:-.05em;line-height:1.08;margin:20px 0;color:#181818}
+.hero h1 .trust-accent{color:var(--red)}
+.hero p{font-size:17px;color:#46423f;max-width:680px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:10px;padding:13px 19px;font-weight:800;font-size:13px;cursor:pointer}
+.btn-primary{background:var(--red);color:#fff}
+.btn-primary:hover{background:#62271b}
+.btn-outline-light{border:1px solid rgba(24,24,24,.28);color:#181818;background:#fff}
+
+.hero-panel{background:#fff;border:1px solid #e2dbd5;border-radius:24px;padding:30px;box-shadow:0 16px 40px rgba(24,24,24,.05)}
+.hero-panel-main{display:flex;flex-direction:column;gap:6px;padding-bottom:25px;border-bottom:1px solid var(--line)}
+.hero-number{font:800 54px Manrope;color:#181818}
+.hero-panel-main span:last-child{font-size:14px;color:#57534e}
+.mini-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:16px}
+.mini-stat{padding:18px;background:#f7f5f2;border:1px solid var(--line);border-radius:13px;min-height:105px}
+.mini-stat b{display:block;font:800 20px Manrope;color:#181818}
+.mini-stat span{font-size:11px;color:#6d6d6d}
+
+.section{padding:88px 0}
+.soft{background:var(--soft)}
+.section-heading{max-width:760px;margin-bottom:42px;text-align:left}
+.section-heading h2{font:800 38px/1.15 Manrope;letter-spacing:-.035em;margin:12px 0}
+.section-heading p{color:var(--muted);margin:0}
+.about-grid,.compliance-grid,.presence-grid,.contact-grid,.leadership-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.about-copy p,.leadership-copy p{font-size:16px;color:#4d4946}
+.about-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.about-cards article,.service-card,.process-grid article,.reach-card,.form-card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+.about-cards article{background:var(--grey);border-color:#333;color:#fff}
+.about-cards article p{color:#d2d0ce}
+.about-cards span,.service-card>span{font:800 11px Manrope;color:var(--red);letter-spacing:.12em}
+.about-cards h3,.service-card h3,.process-grid h3{font:800 20px Manrope;margin:10px 0}
+.about-cards span{color:#e0a391}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service-card p,.process-grid p{color:#666;font-size:14px}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.process-grid article>b{font:800 28px Manrope;color:var(--red)}
+.dark-section{background:var(--grey);color:#fff}
+.dark-section p{color:#d2d0ce}
+.eyebrow.light{color:#e0b5aa}
+.compliance-grid h2{font:800 38px/1.15 Manrope;margin:12px 0}
+
+.client-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.client-card{border:1px solid var(--line);border-radius:16px;padding:24px;min-height:205px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;background:#fff}
+.client-card img{display:block;width:100%;height:125px;object-fit:contain}
+.client-card strong{font:800 15px Manrope}
+
+.gold-eyebrow{color:var(--gold)!important}
+.recognition-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.recognition-card{background:#fff;border:1px solid #e6e2df;border-radius:18px;overflow:hidden}
+.award-visual{height:220px;background:#faf9f6;display:grid;place-items:center;padding:18px;border-bottom:1px solid #eee}
+.award-visual img{width:auto;max-width:88%;height:auto;max-height:184px;object-fit:contain;display:block}
+.award-date{color:var(--gold);font:800 11px Manrope;letter-spacing:.14em;padding:20px 22px 0}
+.recognition-card h3{font:800 19px Manrope;line-height:1.25;margin:8px 22px}
+.recognition-card p{font-size:14px;color:#666;margin:0 22px 24px}
+
+.presence-grid{align-items:center}
+.reach-card{background:var(--grey);color:#fff;border-color:#333}
+.reach-card div{padding:18px 0;border-bottom:1px solid #3a3a3a}
+.reach-card div:last-child{border-bottom:0}
+.reach-card b{display:block;font:800 19px Manrope;color:#fff}
+.reach-card span{font-size:13px;color:#c2bdb8}
+
+.leadership-section{background:#fff}
+.leadership-panel{background:var(--grey);border:1px solid #303030;border-radius:24px;padding:46px;color:#fff;position:relative;overflow:hidden}
+.leadership-panel:after{content:'25+';position:absolute;right:-20px;bottom:-55px;font:800 210px/1 Manrope;color:rgba(165,67,49,.22);pointer-events:none}
+.leadership-copy{position:relative;z-index:1}
+.leadership-copy p{color:#d8d5d2;max-width:760px}
+.leader-kicker{font:800 11px Manrope;letter-spacing:.16em;text-transform:uppercase;color:#e0b5aa}
+.leader-name{font:800 clamp(34px,4vw,54px)/1.08 Manrope;letter-spacing:-.04em;margin:10px 0;color:#fff}
+.leader-role{font:700 15px Manrope;color:#e38b78}
+.leadership-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px;max-width:700px}
+.leadership-fact{border:1px solid #3a3a3a;background:#202020;border-radius:14px;padding:18px}
+.leadership-fact b{display:block;font:800 24px Manrope;color:#fff}
+.leadership-fact span{font-size:12px;color:#bdb8b3}
+
+.career-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.career-card{border:1px solid #3a3a3a;background:#202020;color:#fff;border-radius:16px;padding:24px;text-align:left;cursor:pointer;min-height:180px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}
+.career-card:hover{border-color:#a55c4c;transform:translateY(-2px)}
+.career-card span{font:800 10px Manrope;letter-spacing:.14em;color:#e0b5aa}
+.career-card h3{font:800 20px/1.25 Manrope;margin:12px 0;color:#fff}
+.career-card b{color:#e38b78;font-size:13px}
+
+.forms-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.form-card h3{font:800 22px Manrope;margin-top:0}
+.form-card label{display:block;font-size:12px;font-weight:700;margin:12px 0}
+.form-card input,.form-card select,.form-card textarea{width:100%;margin-top:6px;padding:11px 12px;border:1px solid #ddd;border-radius:9px;outline:none;background:#fff;color:#181818}
+.form-card textarea{min-height:110px;resize:vertical}
+.form-card small{display:block;color:#6d6d6d;margin-top:10px}
+
+.contact-section{background:#fff}
+.contact-list{display:grid;gap:12px}
+.contact-list>a,.contact-list>div{border-bottom:1px solid var(--line);padding:14px 0}
+.contact-list span{display:block;color:#787470;font:800 10px Manrope;letter-spacing:.14em}
+.contact-list b{display:block;font-size:15px;margin-top:4px}
+.contact-phone-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-phone-grid>a{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}
+.contact-phone-grid b{font-size:17px}
+.contact-main h2{font:800 clamp(34px,4vw,48px)/1.08 Manrope;letter-spacing:-.035em;margin:14px 0}
+.contact-main p{font-size:17px;color:#57534e}
+.map-link{color:var(--red);font-weight:800}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.68);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+.modal.open{display:flex}
+.modal-box{width:min(720px,100%);max-height:90vh;overflow:auto;background:#fff;color:#181818;border-radius:20px;padding:30px;position:relative}
+.modal-close{position:absolute;right:16px;top:12px;border:0;background:#f3f2f0;color:#181818;width:36px;height:36px;border-radius:50%;font-size:22px;cursor:pointer}
+.job-meta{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0}
+.job-meta div{background:#f7f6f4;border-radius:12px;padding:13px}
+.job-meta span{display:block;font-size:10px;color:#6d6d6d;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+.job-meta b{display:block;margin-top:3px;font-size:14px}
+.job-detail h4{font:800 15px Manrope;margin:20px 0 8px}
+.job-detail ul{padding-left:20px;color:#4d4946}
+.modal-actions{display:flex;gap:10px;margin-top:24px}
+.modal-actions .btn{border:0}
+
+.footer-in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding:28px 0;color:#6d6d6d;font-size:12px}
+.connect-links{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.connect-btn{display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;border-radius:9px;font-size:12px;font-weight:800;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.connect-btn:hover{border-color:var(--red);color:var(--red)}
+.connect-btn.wa{background:#25d366;border-color:#25d366;color:#fff}
+
+/* Compact Circular Theme Switcher */
+.theme-float{position:fixed;right:18px;bottom:18px;width:52px;height:52px;border-radius:50%;border:1.5px solid #9b2c22;background:#181818;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;z-index:60;box-shadow:0 10px 24px rgba(0,0,0,.25);transition:.2s}
+.theme-float:hover{transform:translateY(-2px);border-color:#ebb2a0}
+.theme-float .theme-dot{width:9px;height:9px;border-radius:50%;background:#f7f6f4;border:1.5px solid #9b2c22}
+.theme-float .theme-label{font:800 8px/1 Manrope;letter-spacing:.06em;text-transform:uppercase}
+
+/* Comprehensive Dark Theme Overrides */
+html.dark-theme body{background:#0f1115;color:#f4f2ef}
+html.dark-theme .topbar{background:#090a0d;color:#d6d1cc;border-bottom-color:#242830}
+html.dark-theme .site-header{background:rgba(15,17,21,.96);border-bottom-color:#282d37}
+html.dark-theme .brand{color:#f5f3f0}
+html.dark-theme .brand img{background:#fff;padding:4px 8px;border-radius:8px}
+html.dark-theme .nav-links{color:#e2ded9}
+html.dark-theme .nav-links a:hover{color:#ebb2a0}
+html.dark-theme .nav-cta{background:#9b2c22;color:#fff}
+html.dark-theme .menu-btn{color:#f4f2ef}
+
+html.dark-theme .hero{
+  color:#f5f3f0;
+  background:
+    radial-gradient(900px 420px at 85% 0%, rgba(201,138,119,.14), transparent 65%),
+    linear-gradient(180deg, #121419 0%, #171a20 100%);
+}
+html.dark-theme .hero:before{background:radial-gradient(circle, rgba(224,163,145,.12), transparent 70%)}
+html.dark-theme .hero .eyebrow{color:#ebb2a0}
+html.dark-theme .hero h1{color:#ffffff}
+html.dark-theme .hero h1 .trust-accent{color:#ebb2a0}
+html.dark-theme .hero p{color:#d8d3ce}
+html.dark-theme .btn-primary{background:#9b2c22;color:#fff}
+html.dark-theme .btn-primary:hover{background:#b8382c}
+html.dark-theme .btn-outline-light{border-color:#4b5262;color:#f5f3f0;background:#1b1f27}
+html.dark-theme .hero-panel{background:#181b22;border-color:#303644;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+html.dark-theme .hero-panel-main{border-bottom-color:#2d323f}
+html.dark-theme .hero-number{color:#ffffff}
+html.dark-theme .hero-panel-main span:last-child{color:#cfc9c3}
+html.dark-theme .mini-stat{background:#20242d;border-color:#323846}
+html.dark-theme .mini-stat b{color:#ffffff}
+html.dark-theme .mini-stat span{color:#c4beb8}
+
+html.dark-theme .soft{background:#14171d}
+html.dark-theme .leadership-section,html.dark-theme .contact-section{background:#0f1115}
+html.dark-theme .eyebrow{color:#ebb2a0}
+html.dark-theme .section-heading h2,
+html.dark-theme .contact-main h2,
+html.dark-theme .service-card h3,
+html.dark-theme .process-grid h3,
+html.dark-theme .client-card strong,
+html.dark-theme .recognition-card h3,
+html.dark-theme .form-card h3,
+html.dark-theme .contact-list b,
+html.dark-theme .contact-phone-grid b{color:#f6f4f1}
+html.dark-theme .section-heading p,
+html.dark-theme .contact-main p,
+html.dark-theme .service-card p,
+html.dark-theme .process-grid p,
+html.dark-theme .recognition-card p,
+html.dark-theme .form-card small,
+html.dark-theme footer,
+html.dark-theme .footer-in{color:#c6c0ba}
+html.dark-theme .about-copy p{color:#dfd9d3}
+html.dark-theme .service-card,
+html.dark-theme .process-grid article,
+html.dark-theme .form-card,
+html.dark-theme .client-card,
+html.dark-theme .recognition-card,
+html.dark-theme .contact-phone-grid>a{background:#1a1d24;border-color:#323743;color:#f4f2ef}
+html.dark-theme .process-grid article>b,
+html.dark-theme .service-card>span{color:#ebb2a0}
+html.dark-theme .award-visual{background:#13161b;border-bottom-color:#2c313c}
+html.dark-theme .contact-list>a,
+html.dark-theme .contact-list>div{border-bottom-color:#2c313c}
+html.dark-theme .contact-list span{color:#b5afa9}
+html.dark-theme .map-link{color:#e9b1a0}
+html.dark-theme .form-card label{color:#e6e1dc}
+html.dark-theme .form-card input,
+html.dark-theme .form-card select,
+html.dark-theme .form-card textarea{background:#121419;border-color:#393f4d;color:#f6f4f1}
+html.dark-theme .connect-btn{background:#1a1d24;border-color:#363c49;color:#f4f2ef}
+html.dark-theme .connect-btn:hover{border-color:#ebb2a0;color:#ebb2a0}
+html.dark-theme .modal-box{background:#1a1d24;color:#f6f4f1;border:1px solid #353b49}
+html.dark-theme .modal-close{background:#262b36;color:#f6f4f1}
+html.dark-theme .job-meta div{background:#222630}
+html.dark-theme .job-meta span{color:#c2bcb6}
+html.dark-theme .job-detail ul{color:#dcd7d2}
+html.dark-theme .theme-float{background:#f7f6f4;color:#181818;border-color:#9b2c22}
+html.dark-theme .theme-float .theme-dot{background:#181818;border-color:#9b2c22}
+
+@media(max-width:950px){
+  .nav-links{display:none}.menu-btn{display:block}
+  .nav-links.open{display:flex;position:absolute;top:78px;left:0;right:0;background:#fff;padding:18px 4%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+  html.dark-theme .nav-links.open{background:#1a1d24;border-bottom-color:#323743}
+  .hero-grid,.about-grid,.compliance-grid,.presence-grid,.contact-grid,.leadership-grid{grid-template-columns:1fr}.hero-grid{padding:70px 0}
+  .service-grid,.process-grid,.recognition-grid,.career-grid{grid-template-columns:1fr 1fr}.client-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .topbar-in{flex-direction:column;align-items:flex-start;gap:2px}.brand{width:auto;height:46px}.brand img{height:38px;max-width:190px;object-fit:contain}
+  .section{padding:64px 0}.section-heading h2{font-size:30px}
+  .about-cards,.service-grid,.process-grid,.recognition-grid,.career-grid,.client-grid,.forms-grid{grid-template-columns:1fr}
+  .mini-stats{grid-template-columns:1fr 1fr}.job-meta{grid-template-columns:1fr}
+  .award-visual{height:210px}.award-visual img{max-height:170px}
+  .contact-phone-grid,.leadership-facts{grid-template-columns:1fr}.footer-in{flex-direction:column;align-items:flex-start}.leadership-panel{padding:32px 24px}
+}
 </style>
-<link rel="stylesheet" href="./theme.css?v=20260908">
+<link rel="stylesheet" href="./theme.css?v=20261228">
 </head>
 <body>
 <div class="topbar"><div class="container topbar-in"><span>Astute Business Solutions</span><span>Debt Recovery • Collections • Verification</span></div></div>
-<header class="site-header"><div class="container nav-wrap"><a class="brand" href="#home" aria-label="Astute Business Solutions home"><img src="./assets/abs.webp" alt="Astute Business Solutions logo" onerror="this.style.display='none';this.parentNode.textContent='ASTUTE BUSINESS SOLUTIONS';"></a><button class="menu-btn" aria-label="Open navigation">☰</button><nav class="nav-links"><a href="#about">About</a><a href="#leadership">Leadership</a><a href="#services">Services</a><a href="#process">Process</a><a href="#clients">Clients</a><a href="#recognition">Recognition</a><a href="#careers">Careers</a><a href="#contact">Contact</a></nav><a class="nav-cta" href="#enquiry">Business Enquiry</a></div></header>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="#home" aria-label="Astute Business Solutions home"><img src="./assets/ABS%20LOGO%20(2).png" alt="Astute Business Solutions logo" onerror="this.style.display='none';this.parentNode.textContent='ASTUTE BUSINESS SOLUTIONS';"></a><button class="menu-btn" aria-label="Open navigation">☰</button><nav class="nav-links"><a href="#about">About</a><a href="#leadership">Leadership</a><a href="#services">Services</a><a href="#process">Process</a><a href="#clients">Clients</a><a href="#recognition">Recognition</a><a href="#careers">Careers</a><a href="#contact">Contact</a></nav><a class="nav-cta" href="#enquiry">Business Enquiry</a></div></header>
 <main id="home">
 <section class="hero"><div class="container hero-grid"><div class="hero-copy"><div class="eyebrow">ASTUTE BUSINESS SOLUTIONS</div><h1>Recovering Dues.<br>Restoring Value.<br>Building <span class="trust-accent">Trust.</span></h1><p>Astute Business Solutions is a specialised debt recovery, collections, and verification services organisation in the financial services domain designed around disciplined processes, compliance and measurable outcomes.</p><div class="actions"><a class="btn btn-primary" href="#enquiry">Partner With Us</a><a class="btn btn-outline-light" href="#careers">Explore Careers</a></div></div><div class="hero-panel"><div class="hero-panel-main"><span class="hero-number">10+ years</span><span>Over a decade of operational presence in financial services</span></div><div class="mini-stats"><div class="mini-stat"><b>25+</b><span>years of industry leadership</span></div><div class="mini-stat"><b>Pan-India</b><span>reach</span></div></div></div></div></section>
 <section class="section" id="about"><div class="container"><div class="section-heading"><div class="eyebrow">WHO WE ARE</div><h2>About Us</h2></div><div class="about-grid"><div class="about-copy"><p>Astute Business Solutions is a specialised debt recovery, collections, and verification services organisation in the financial services domain. The company supports banks, NBFCs, fintech companies, and financial institutions through compliant, process-driven recovery strategies designed to deliver consistent and measurable portfolio outcomes.</p><p>Powered by structured processes and technology-enabled operations, Astute Business Solutions delivers transparent reporting and consistently strong recovery performance across client portfolios.</p></div><div class="about-cards"><article><span>01</span><h3>Vision</h3><p>To be a trusted and leading organization in recovery and verification services, defined by integrity, operational strength and consistent delivery of high quality financial outcomes.</p></article><article><span>02</span><h3>Mission</h3><p>To deliver structured, ethical, and intelligence-driven recovery solutions through disciplined processes and skilled professionals creating measurable performance standards.</p></article></div></div></div></section>
@@ -57,9 +296,9 @@ html.dark-theme .theme-float .theme-dot{background:#181818}
 <section class="section" id="enquiry"><div class="container"><div class="section-heading"><div class="eyebrow">CONNECT WITH US</div><h2>Start a conversation with ABS.</h2><p>Business enquiries and job applications can be sent directly to WhatsApp.</p></div><div class="forms-grid"><form class="form-card" id="businessForm"><h3>Business Enquiry</h3><label>Name<input required name="name"></label><label>Company<input name="company"></label><label>Phone<input required name="phone" type="tel"></label><label>Email<input required name="email" type="email"></label><label>Message<textarea required name="message"></textarea></label><button class="btn btn-primary" type="submit">Send Enquiry</button><small>Opens WhatsApp with your enquiry.</small></form><form class="form-card" id="jobForm"><h3>Job Application</h3><label>Name<input required name="name"></label><label>Phone<input required name="phone" type="tel"></label><label>Email<input required name="email" type="email"></label><label>Position<select required name="role"><option value="">Select position</option><option>Tele-caller - Collections/ Recovery</option><option>Supervisor - Collections/ Recovery</option><option>Team Leader - Collections/ Recovery</option><option>Field Executive - Collections/ Recovery</option><option>Backend Operator - Admin</option><option>Others</option></select></label><label>Experience<input name="experience"></label><label>Message<textarea name="message"></textarea></label><button class="btn btn-primary" type="submit">Send Application</button><small>Opens WhatsApp with your application details.</small></form></div></div></section>
 <section class="section" id="contact"><div class="container contact-grid"><div class="contact-main"><div class="eyebrow">GET IN TOUCH</div><h2>Astute Business Solutions</h2><p>Precision. Compliance. Performance.</p></div><div class="contact-list"><div class="contact-phone-grid"><a href="tel:+919899199249"><span>PHONE</span><b>+91 9899199249</b></a><a href="tel:+918448952668"><span>PHONE</span><b>+91 8448952668</b></a></div><a href="mailto:sumit.bhatia@astutebusiness.co.in"><span>E-MAIL</span><b>sumit.bhatia@astutebusiness.co.in</b></a><div><span>OFFICE</span><b>WZ-2/10A, 3rd Floor, Surya Complex, Budella Market, Vikas Puri, New Delhi - 110018</b></div><a class="map-link" href="https://maps.app.goo.gl/zfMsBftTLVyd1VKt8?g_st=ic" target="_blank" rel="noopener">Open office location in Google Maps →</a></div></div></section>
 </main>
-<footer><div class="container footer-in"><div><strong>ASTUTE BUSINESS SOLUTIONS</strong></div><div class="connect-links"><a class="connect-btn" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a><a class="connect-btn" href="mailto:sumit.bhatia@astutebusiness.co.in">E-mail</a><a class="connect-btn wa" href="https://wa.me/918448952668" target="_blank" rel="noopener">WhatsApp</a></div><div>© <span id="year"></span> Astute Business Solutions. All rights reserved.</div></div></footer>
+<footer><div class="container footer-in"><div><strong>ASTUTE BUSINESS SOLUTIONS</strong></div><div class="connect-links"><a class="connect-btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a class="connect-btn" href="mailto:sumit.bhatia@astutebusiness.co.in">E-mail</a><a class="connect-btn wa" href="https://wa.me/918448952668" target="_blank" rel="noopener">WhatsApp</a></div><div>© <span id="year"></span> Astute Business Solutions. All rights reserved.</div></div></footer>
 <button class="theme-float" id="themeToggle" type="button" aria-label="Change theme" title="Change theme"><span class="theme-dot" aria-hidden="true"></span><span class="theme-label" id="themeLabel">Dark</span></button>
-<div class="modal" id="jobModal" aria-hidden="true"><div class="modal-box"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="eyebrow" id="jobType">JOB DETAILS</div><h2 id="jobTitle" style="font:800 32px/1.15 Manrope;margin:12px 0"></h2><div class="job-meta" id="jobMeta"></div><div class="job-detail" id="jobDetail"></div><div class="modal-actions"><button class="btn btn-primary" id="applyFromModal">Apply for this role</button><button class="btn" style="background:#eee" id="closeFromModal">Close</button></div></div></div>
+<div class="modal" id="jobModal" aria-hidden="true"><div class="modal-box"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="eyebrow" id="jobType">JOB DETAILS</div><h2 id="jobTitle" style="font:800 32px/1.15 Manrope;margin:12px 0"></h2><div class="job-meta" id="jobMeta"></div><div class="job-detail" id="jobDetail"></div><div class="modal-actions"><button class="btn btn-primary" id="applyFromModal">Apply for this role</button><button class="btn" style="background:#eee;color:#181818" id="closeFromModal">Close</button></div></div></div>
 <script>
 const jobs={
  telecaller:{title:'Tele-caller - Collections/ Recovery',type:'OPERATIONS',meta:[['Employment','Full-Time'],['Location','Wz-2/10 A, First & Third Floor, Surya Complex, Budella, Vikas Puri, New Delhi - 110018'],['Experience','0–2 years'],['Salary','₹12,000 – ₹30,000/month + incentives'],['Hours','9:30 AM to 6:30 PM'],['Work week','Six working days']],overview:'Contact customers regarding pending payments, ensure timely recovery of dues, follow up on overdue accounts, maintain interaction records, and support the overall debt recovery process.',skills:['Graduate in any field','Hindi, English and regional language communication','Basic MS Excel and computer operations','Good negotiation and convincing skills','DRA certification preferred']},
