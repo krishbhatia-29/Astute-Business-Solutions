@@ -5,12 +5,12 @@
   --accent-soft: #d98b76;
 }
 
-/* Logo: show full unclipped mark */
+/* Brand logo: unclipped, crisp, full mark visible */
 .brand {
   width: auto !important;
   min-width: 140px !important;
-  max-width: 240px !important;
-  height: 54px !important;
+  max-width: 260px !important;
+  height: 52px !important;
   flex: 0 0 auto !important;
   margin-right: auto !important;
   overflow: visible !important;
@@ -245,6 +245,17 @@
 .contact-phone-grid b { font-size: 18px !important; color: #181818 !important; }
 .map-link { color: var(--accent) !important; }
 
+/* Compact circular theme switcher */
+.theme-float {
+  position: fixed !important;
+  right: 18px !important;
+  bottom: 18px !important;
+  width: 52px !important;
+  height: 52px !important;
+  border-radius: 50% !important;
+  z-index: 60 !important;
+}
+
 /* Dark theme: minimal obsidian + warm champagne/terracotta contrast */
 html.dark-theme body { background: #0f1115 !important; color: #f4f2ef !important; }
 html.dark-theme .topbar { background: #090a0d !important; color: #d6d1cc !important; border-bottom-color: #242830 !important; }
@@ -412,23 +423,4 @@ html.dark-theme .job-detail ul { color: #dcd7d2 !important; }
   }
   .leadership-section { padding-top: 64px !important; padding-bottom: 64px !important; }
   .contact-phone-grid { grid-template-columns: 1fr !important; }
-}
-header .brand,
-header a.brand {
-  width: auto !important;
-  min-width: 0 !important;
-  max-width: none !important;
-  height: auto !important;
-  flex: 0 0 auto !important;
-  overflow: visible !important;
-  background: none !important;
-}
-
-header .brand img,
-header a.brand img {
-  display: block !important;
-  width: auto !important;
-  height: 44px !important;
-  max-width: 240px !important;
-  object-fit: contain !important;
 }
